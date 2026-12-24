@@ -4,6 +4,10 @@
 
 I am interested in how intelligent systems interact with people and the physical world. Through coursework, research, and product development, I use software to turn these questions into practical projects and prototypes.
 
+## Video Portfolio · 1:18
+
+https://github.com/user-attachments/assets/95becb5d-190c-4bd5-bd8c-dea16ecb68df
+
 ## What I'm Currently Working on
 
 - Taking full ownership of the end-to-end design and development of a user-facing AI chatbot at Philo Homes. Additional details are confidential.
