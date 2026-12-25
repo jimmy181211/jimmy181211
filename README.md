@@ -1,37 +1,38 @@
 # Jinhong (Jimmy) Ouyang
 
-**UC San Diego student | Exploring embodied AI, cognitive science, HCI, and energy systems**
+**Mathematics–Computer Science at UC San Diego · Founder of [Gamma ACC](https://gammaacc.com/)**
 
-I am interested in how intelligent systems interact with people and the physical world. Through coursework, research, and product development, I use software to turn these questions into practical projects and prototypes.
+When my student association needed a way to find meeting times, I built **Whenkin** with React and TypeScript. My department head reviewed each version, and I revised the app based on that feedback. UCSD CSSA now uses it to schedule meetings.
+
+I’m interested in human–computer interaction, cognitive science, and energy systems. I’m exploring embodied AI with the ML and Simulation team at Triton Droids.
 
 ## Video Portfolio · 1:18
 
 https://github.com/user-attachments/assets/95becb5d-190c-4bd5-bd8c-dea16ecb68df
 
-## What I'm Currently Working on
+## Work with teams and clients
 
-- Taking full ownership of the end-to-end design and development of a user-facing AI chatbot at Philo Homes. Additional details are confidential.
-- Building commissioned websites for WUYIGE (DAXIN) Guangzhou Branch and DaxinSuian.
-- Continuing to develop Calmanta, GlyphTempo, and SocketSight and prepare them for release via my company Gamma Acc.
-- Developing a series of research papers. Preparing it for publication is part of the "Intro to ML" course assessment. The papers examine why keyboard-based text entry may remain important as input methods evolve, which provides the research motivation for GlyphTempo.
-- Deepening my foundations in AI and software engineering.
+- **Philo Homes · Software Engineering Intern · Jun–Sep 2026** — With my supervisor’s guidance, I designed and prototyped a user-facing AI chatbot. I also worked with colleagues on the Medusa backend design and researched technical questions for the team.
+- **NBA performance and salaries · UC San Diego** — I co-led a team of five investigating how well player performance predicts next season’s pay. I worked on the Python analysis and visualizations for our [team project](https://github.com/jimmy181211/Group134_WI26). Our COGS 108 final project earned full marks.
+- **[Eidos Journal](https://eidosjournalatucsd.org/salons/) · Technical Lead** — My colleagues and I organized a talk by Cquesta researchers on careers in plant biotechnology. I handled technical support for the event, which drew nearly 100 people.
+- **Client websites** — I built the sites that [DAXIN Guangzhou](https://daxincpa-gz.com/) and [DaxinSuian](https://daxin-suian.com/) adopted as their official websites.
 
-## Selected Projects
+## Selected projects
 
-### [Calmanta](https://gammaacc.com/)
+I founded [Gamma ACC](https://gammaacc.com/) to build apps and services for needs I saw in the market.
 
-An approval-first AI companion for reviewing and drafting online replies, with risk classification, cloud/local data storage, and human approval before content is sent or posted. Planning experiments to evaluate the product's ideas and effects.
+- **[Calmanta](https://gammaacc.com/)** helps people review and draft online replies. Users approve each message before it goes out.
+- **[GlyphTempo](https://glyphtempo.com/)** adapts typing practice to each learner. The design grew out of a typing research proposal I helped lead with classmates at the Shorelight summer program at Johns Hopkins.
+- **[SocketSight](https://gammaacc.com/?lang=en)** lets Windows users monitor local TCP connections, set rules, inspect processes, and export results to CSV.
+- **[DataStructureVisualiser](https://github.com/jimmy181211/DataStructureVisualiser)** is an interactive Python and Tkinter tool for exploring structures from linked lists to red-black trees.
 
-### [GlyphTempo](https://glyphtempo.com/)
+## Writing and learning
 
-An adaptive English QWERTY typing assessment and practice research prototype. It grew from a typing-training proposal at Shorelight's JHU program. Planning experiments to evaluate the product's ideas and effects.
-### [SocketSight](https://github.com/jimmy181211/connection-watcher)
+I’ve published [42 programming articles on CSDN](https://blog.csdn.net/jimmy1881415157), where my blog has received over 60,000 visits. In [one exchange](https://blog.csdn.net/jimmy1881415157/article/details/127168173), a reader’s Python app kept crashing because a JSON file was missing. I suggested checking whether the file existed before opening it. They wrote back to say it worked.
 
-A Windows tool for rule-based local TCP connection monitoring, with configurable checks, process context, CSV logging, and user-controlled feedback.
-
-### [DataStructureVisualiser](https://github.com/jimmy181211/DataStructureVisualiser)
-
-An interactive Python/Tkinter tool for visualizing core data structures, including stacks, queues, linked-lists, hash maps, max/min-heaps, red-black trees, and AVL trees.
+- **Shorelight Summer AI Institute · 2026** — At UC Berkeley, I helped lead a team capstone on AI chatbots. At Johns Hopkins, our typing proposal led me to explore [why keyboard input still matters](https://github.com/jimmy181211/why-keyboard-may-remain-dominant).
+- **Path Academics · 2026** — I led a team project on email spam classification as part of an introductory machine learning course.
+- **Guangdong Huaxing Bank and DAXIN · 2025** — I helped the bank’s operations team maintain financial records and prepare reports. At DAXIN, I supported the HR operations manager and contacted Feishu about the team’s internal workflows.
 
 ## Other Projects
 
@@ -40,26 +41,13 @@ An interactive Python/Tkinter tool for visualizing core data structures, includi
 - [AssemblyPrograms](https://github.com/jimmy181211/AssemblyPrograms)
 - [SpaceRockGame](https://github.com/jimmy181211/spaceRockGame)
 - [Keyboard Research Archive](https://github.com/jimmy181211/why-keyboard-may-remain-dominant)
-- [COGS 108 Team Project](https://github.com/jimmy181211/Group134_WI26)
 - [View all public repositories](https://github.com/jimmy181211?tab=repositories)
 
-## Experience & Academic Highlights
+## Technical skills
 
-- **Philo Homes** (June 2026 - present): Taking full ownership of the end-to-end design and development of a user-facing AI chatbot.
-- **Shorelight Summer AI Institute** (Jul 6 – Aug 1, 2026): Helped lead an AI chatbot capstone at the UCB program and a typing-training academic proposal at the JHU program. The proposal shaped GlyphTempo's functional architecture and led to its development. Faculty presented their own research in embodied AI, robotics, cognitive science, and energy systems, alongside inspiring guest lectures.
-- **Machine Learning Coursework, Path Academics** (Feb– Jun, 2026): Completed a mathematically rigorous course "Intro to ML" by an MIT tenured professor, led a team project on email spam classification. I am currently developing a research paper as part of the course assessment.
-- **COGS 108: Introduction to Data Science** (Jan- March, 2026): Co-led a final group project that received full marks.
-- **Huaxin Guangdong Bank & Daxin CPA HR Department** （June- Aug, 2025): Gained experience with business operations and organizational workflows.
+**Languages** · Python, Java, JavaScript, TypeScript, C, C++, C#, NASM x86 assembly
 
-## Technical Skills
-
-### Languages
-
-Python, Java, JavaScript/TypeScript, C/C++, C#, NASM x86 Assembly
-
-### Tools and areas
-
-Object-oriented programming, data structures and algorithms, React, Django, node.js, Android Studio, Git/GitHub, machine learning, unit testing, model evaluation, and software prototyping
+**Tools and methods** · React, Django, Node.js, Android Studio, Git, GitHub, pandas, NumPy, object-oriented programming, data structures and algorithms, machine learning, unit testing, model evaluation, and software prototyping
 
 ## Contact
 
