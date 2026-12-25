@@ -12,7 +12,7 @@ https://github.com/user-attachments/assets/95becb5d-190c-4bd5-bd8c-dea16ecb68df
 
 ## Work with teams and clients
 
-- **Philo Homes · Software Engineering Intern · Jun–Sep 2026** — With my supervisor’s guidance, I designed and prototyped a user-facing AI chatbot. I also worked with colleagues on the Medusa backend design and researched technical questions for the team.
+- **Philo Homes · Software Engineering Intern · 2026** — Under the guidance of my supervisor, I designed and developed a user-facing AI chatbot prototype. I worked with my colleagues to design the Medusa backend and conducted research for the team.
 - **NBA performance and salaries · UC San Diego** — I co-led a team of five investigating how well player performance predicts next season’s pay. I worked on the Python analysis and visualizations for our [team project](https://github.com/jimmy181211/Group134_WI26). Our COGS 108 final project earned full marks.
 - **[Eidos Journal](https://eidosjournalatucsd.org/salons/) · Technical Lead** — My colleagues and I organized a talk by Cquesta researchers on careers in plant biotechnology. I handled technical support for the event, which drew nearly 100 people.
 - **Client websites** — I built the sites that [DAXIN Guangzhou](https://daxincpa-gz.com/) and [DaxinSuian](https://daxin-suian.com/) adopted as their official websites.
@@ -32,7 +32,7 @@ I’ve published [42 programming articles on CSDN](https://blog.csdn.net/jimmy18
 
 - **Shorelight Summer AI Institute · 2026** — At UC Berkeley, I helped lead a team capstone on AI chatbots. At Johns Hopkins, our typing proposal led me to explore [why keyboard input still matters](https://github.com/jimmy181211/why-keyboard-may-remain-dominant).
 - **Path Academics · 2026** — I led a team project on email spam classification as part of an introductory machine learning course.
-- **Guangdong Huaxing Bank and DAXIN · 2025** — I helped the bank’s operations team maintain financial records and prepare reports. At DAXIN, I supported the HR operations manager and contacted Feishu about the team’s internal workflows.
+- **Guangdong Huaxing Bank and DAXIN · 2025** — Alex and I helped our colleagues at the bank maintain financial records and draft business reports. At DAXIN, I supported the HR operations manager and contacted Feishu about the team’s internal workflows.
 
 ## Other Projects
 
