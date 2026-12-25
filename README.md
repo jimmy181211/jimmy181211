@@ -32,7 +32,7 @@ I’ve published [42 programming articles on CSDN](https://blog.csdn.net/jimmy18
 
 - **Shorelight Summer AI Institute · 2026** — At UC Berkeley, I helped lead a team capstone on AI chatbots. At Johns Hopkins, our typing proposal led me to explore [why keyboard input still matters](https://github.com/jimmy181211/why-keyboard-may-remain-dominant).
 - **Path Academics · 2026** — I led a team project on email spam classification as part of an introductory machine learning course.
-- **Guangdong Huaxing Bank and DAXIN · 2025** — Alex and I helped our colleagues at the bank maintain financial records and draft business reports. At DAXIN, I supported the HR operations manager and contacted Feishu about the team’s internal workflows.
+- **Guangdong Huaxing Bank and DAXIN · 2025** — I helped my colleagues at the bank maintain financial records and draft business reports. At DAXIN, I supported the HR operations manager and contacted Feishu about the team’s internal workflows.
 
 ## Other Projects
 
